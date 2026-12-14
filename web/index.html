@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISKONNECT | Scholarship Assistant</title>
+
+  <link rel="stylesheet" href="/web/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+  <script src="/web/chat.js" defer></script>
+</head>
+
+<body>
+  <main class="app-container">
+
+    <!-- HEADER -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">I</div>
+        <div class="brand-text">
+          <h2>ISKONNECT</h2>
+          <span>YOUR CONNECTION TO OPPORTUNITY</span>
+        </div>
+      </div>
+
+      <button type="button" id="reset" disabled>
+        + New conversation
+      </button>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+      <div class="hero-content">
+        <span class="eyebrow">YOUR FUTURE STARTS HERE</span>
+
+        <h1>
+          Big dreams deserve<br>
+          <span>equal opportunities.</span>
+        </h1>
+
+        <p>
+          Finding financial support for your education shouldn't
+          be complicated. Let's find opportunities that match your goals.
+        </p>
+
+        <div class="hero-tag">
+          <span class="tag-dot"></span>
+          Your journey to accessible education starts here.
+        </div>
+      </div>
+
+      <!-- GRADUATION CAP DECORATION -->
+      <div class="hero-decoration">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="cap-icon">
+          <img
+            src="/web/images/gradhat.jpg"
+            alt="Graduation cap"
+          >
+        </div>
+
+        <div class="floating-note">
+          <span class="note-star">✦</span>
+          Your future matters.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+
+      <div class="feature-card">
+        <span class="feature-number">01</span>
+        <div class="feature-icon">⌕</div>
+        <h3>Find Scholarships</h3>
+        <p>
+          Explore scholarship and financial assistance programs
+          that may match your goals.
+        </p>
+        <span class="feature-link">Explore opportunities <span>↗</span></span>
+      </div>
+
+      <div class="feature-card">
+        <span class="feature-number">02</span>
+        <div class="feature-icon">✓</div>
+        <h3>Check Eligibility</h3>
+        <p>
+          Understand how your qualifications compare with
+          the program requirements.
+        </p>
+        <span class="feature-link">Check qualifications <span>↗</span></span>
+      </div>
+
+      <div class="feature-card">
+        <span class="feature-number">03</span>
+        <div class="feature-icon">▤</div>
+        <h3>Prepare Requirements</h3>
+        <p>
+          Organize the documents you may need before
+          submitting your application.
+        </p>
+        <span class="feature-link">Get prepared <span>↗</span></span>
+      </div>
+
+    </section>
+
+    <!-- CHAT PANEL -->
+    <section class="chat-panel">
+
+      <div class="chat-heading">
+        <div>
+          <span class="eyebrow">LET'S GET STARTED</span>
+          <h2>How can we help you today?</h2>
+          <p>
+            Ask a question about scholarships, eligibility, or requirements.
+          </p>
+        </div>
+
+        <div class="online-indicator">
+          <span></span>
+          Assistant
+        </div>
+      </div>
+
+      <p id="status" class="status-ready" role="status">
+        <span class="status-dot"></span>
+        <strong>Ready</strong>
+        <span class="status-message">ISKONNECT is ready to assist you.</span>
+      </p>
+
+      <section
+        id="messages"
+        aria-label="Conversation"
+        aria-live="polite">
+      </section>
+
+      <form id="chat">
+
+        <label for="message">Your message</label>
+
+        <div class="input-wrapper">
+          <textarea
+            id="message"
+            rows="2"
+            maxlength="1500"
+            required
+            placeholder="e.g. What scholarships can I apply for?">
+          </textarea>
+
+          <button id="send" disabled>
+            Send ↗
+          </button>
+        </div>
+
+        <p class="input-note">
+          ISKONNECT provides guidance based on its available sources.
+          Always verify important details with the official program provider.
+        </p>
+
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <strong>ISKONNECT</strong>
+      <span>Connecting students to opportunities.</span>
+      <span class="footer-mark">MADE FOR A FUTURE WITHOUT LIMITS.</span>
+    </footer>
+
+  </main>
+</body>
+</html>
