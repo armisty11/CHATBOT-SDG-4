@@ -1,0 +1,170 @@
+{
+  "M01": [
+    {
+      "q": "Which fraction is equivalent to 1/2? A. 2/3 B. 2/4 C. 3/4",
+      "a": "B — 2/4"
+    },
+    {
+      "q": "What does the denominator represent? A. Total equal parts B. Selected parts C. The sum",
+      "a": "A — Total equal parts"
+    },
+    {
+      "q": "What is 1/4 of 24? A. 4 B. 6 C. 8",
+      "a": "B — 6"
+    }
+  ],
+  "M02": [
+    {
+      "q": "Solve x + 7 = 12. A. 3 B. 5 C. 19",
+      "a": "B — 5"
+    },
+    {
+      "q": "Solve 3x = 21. A. 7 B. 18 C. 63",
+      "a": "A — 7"
+    },
+    {
+      "q": "To solve 2x + 4 = 10, what should you do first? A. Add 4 B. Multiply by 2 C. Subtract 4 from both sides",
+      "a": "C — Subtract 4 from both sides"
+    }
+  ],
+  "M03": [
+    {
+      "q": "What is 3/5 as a percentage? A. 30% B. 50% C. 60%",
+      "a": "C — 60%"
+    },
+    {
+      "q": "What is 20% of 50? A. 10 B. 20 C. 25",
+      "a": "A — 10"
+    },
+    {
+      "q": "Which ratio is equivalent to 2:5? A. 4:10 B. 2:10 C. 4:5",
+      "a": "A — 4:10"
+    }
+  ],
+  "S01": [
+    {
+      "q": "What form of energy is stored by plants through photosynthesis? A. Chemical B. Sound C. Electrical",
+      "a": "A — Chemical"
+    },
+    {
+      "q": "Which gas is released during photosynthesis? A. Nitrogen B. Oxygen C. Carbon dioxide",
+      "a": "B — Oxygen"
+    },
+    {
+      "q": "What are two inputs of photosynthesis? A. Oxygen and sugar B. Water and carbon dioxide C. Salt and oxygen",
+      "a": "B — Water and carbon dioxide"
+    }
+  ],
+  "S02": [
+    {
+      "q": "What is the change from liquid water to vapor called? A. Condensation B. Evaporation C. Precipitation",
+      "a": "B — Evaporation"
+    },
+    {
+      "q": "Which process forms cloud droplets? A. Condensation B. Collection C. Infiltration",
+      "a": "A — Condensation"
+    },
+    {
+      "q": "Rain is an example of which process? A. Evaporation B. Precipitation C. Condensation",
+      "a": "B — Precipitation"
+    }
+  ],
+  "S03": [
+    {
+      "q": "A 10 N net force acts on 2 kg. What is acceleration? A. 5 m/s² B. 10 m/s² C. 20 m/s²",
+      "a": "A — 5 m/s²"
+    },
+    {
+      "q": "Which unit measures force? A. Kilogram B. Newton C. Meter",
+      "a": "B — Newton"
+    },
+    {
+      "q": "What happens to acceleration if net force doubles and mass stays constant? A. Halves B. Doubles C. Unchanged",
+      "a": "B — Doubles"
+    }
+  ],
+  "E01": [
+    {
+      "q": "What is the main idea? A. Every detail B. The central message C. The first word",
+      "a": "B — The central message"
+    },
+    {
+      "q": "What do supporting details provide? A. Evidence or examples B. Unrelated facts C. Only titles",
+      "a": "A — Evidence or examples"
+    },
+    {
+      "q": "A good summary should be mostly in whose words? A. Your own B. The exact original C. Random words",
+      "a": "A — Your own"
+    }
+  ],
+  "E02": [
+    {
+      "q": "Choose the correct sentence: A. She read books every day. B. She reads books every day. C. She reading books.",
+      "a": "B — She reads books every day"
+    },
+    {
+      "q": "Choose the correct verb: The students ___ ready. A. is B. am C. are",
+      "a": "C — are"
+    },
+    {
+      "q": "Which words are the subject in 'The boys play basketball'? A. The boys B. play C. basketball",
+      "a": "A — The boys"
+    }
+  ],
+  "L01": [
+    {
+      "q": "Which activity is active recall? A. Rereading notes B. Answering from memory C. Highlighting every sentence",
+      "a": "B — Answering from memory"
+    },
+    {
+      "q": "After attempting a question, what should you do? A. Check and correct your answer B. Ignore mistakes C. Stop reading forever",
+      "a": "A — Check and correct your answer"
+    },
+    {
+      "q": "When using flashcards, what should you do before turning over the card? A. Guess from memory B. Copy the answer C. Read both sides",
+      "a": "A — Guess from memory"
+    }
+  ],
+  "L02": [
+    {
+      "q": "What is spaced learning? A. Reviewing after a delay B. Studying all material once C. Skipping review",
+      "a": "A — Reviewing after a delay"
+    },
+    {
+      "q": "How can homework and quizzes support spacing? A. Encourage delayed review B. Eliminate review C. Test only the latest lesson",
+      "a": "A — Encourage delayed review"
+    },
+    {
+      "q": "How often should key concepts be revisited, according to the guide? A. Only once B. At least twice, with time between encounters C. Never",
+      "a": "B — At least twice, with time between encounters"
+    }
+  ],
+  "D01": [
+    {
+      "q": "Before accepting an online claim, what should you do? A. Research the claim and its source B. Trust it if popular C. Share it immediately",
+      "a": "A — Research the claim and its source"
+    },
+    {
+      "q": "What is the aim of evaluating sources? A. Find credibility and validity B. Count the words C. Choose the prettiest page",
+      "a": "A — Find credibility and validity"
+    },
+    {
+      "q": "If a source is difficult to judge, what should you do? A. Ignore evidence B. Examine it more carefully and research its claims C. Assume it is real",
+      "a": "B — Examine it more carefully and research its claims"
+    }
+  ],
+  "F01": [
+    {
+      "q": "Ano ang parehong kayang gawin nina Navy at Bora? A. Sumulat B. Lumipad C. Lumangoy",
+      "a": "A — Sumulat"
+    },
+    {
+      "q": "Ano ang mahilig gawin ni Navy at ni Bora? A. Isports B. Paglalakbay C. Paglipad",
+      "a": "A — Isports"
+    },
+    {
+      "q": "Ano ang pangunahing ideya ng kuwento? A. Magkaaway sila B. Pareho silang may iba’t ibang kakayahan C. Wala silang kayang gawin",
+      "a": "B — Pareho silang may iba’t ibang kakayahan"
+    }
+  ]
+}
