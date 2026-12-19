@@ -86,7 +86,6 @@ knowledge/practice_quizzes.json  Separately authored source-aligned MCQs
 knowledge/README.md         Data provenance and limitations
 web/                        HTML, CSS and browser JS
 tests/test_project.py       Automated API and workflow tests
-docs/                       Report, results, screenshot capture helper
 ```
 
 ## Run tests
@@ -97,18 +96,6 @@ python -m pip install httpx
 python -m unittest discover -s tests -v
 ```
 The suite forces DEMO_MODE and exercises API behavior, tools, memory, validation, guardrails, no-match and a mocked model-shaped action loop. See docs/test-results.txt. Actual Gemini response quality and browser visuals require further verification.
-
-## Local presentation and submission
-
-Per the updated instructor requirements, this version is intended for local execution and ZIP submission. No GitHub repository, Render service, or public application URL is required.
-
-1. Run the chatbot on the presentation computer using the local setup above.
-2. Configure your own Gemini API key in the private `.env` file, then restart the application.
-3. Open http://127.0.0.1:8000/ and run the demonstration script above. Gemini mode requires an internet connection; demo mode can run without the API.
-4. Complete the team contribution record, capture real screenshots, and update the documentation report.
-5. Submit the project ZIP and documentation as instructed by your teacher. Do not include the actual `.env`, virtual environment, or API credentials in the submission.
-
-Stop the local server with Ctrl+C in the terminal.
 
 ## Known limitations
 
@@ -123,13 +110,32 @@ Stop the local server with Ctrl+C in the terminal.
 
 The provided DS314 starter repository and final-project instructions were used as the base. The United Nations Goal 4 reference is https://sdgs.un.org/goals/goal4. The factual knowledge base contains authentic PDF text from OpenStax, NASA, U.S. Department of Energy, IES/U.S. Department of Education, BCcampus, eCampusOntario, University of Oklahoma K20 Center, and an openly licensed ABC+/DepEd-reviewed Filipino reader. Full provenance and licensing are in knowledge/sources.json and knowledge/README.md. Quiz questions are separately authored educational practice, not official questions. No private learner data was collected. Libraries: FastAPI, Uvicorn, Pydantic, LangGraph, LangChain Google GenAI, python-dotenv.
 
-## Team contributions
+1. Prealgebra 2e – OpenStax, Rice University
+https://www.toomey.org/tutor/text_books/OpenStax/Prealgebra2e-WEB.pdf
 
-Student names and actual contributions have not been provided. Each member should add their real name and actual contribution before submitting. Do not invent contributions.
+2. The Harnessed Atom – U.S. Department of Energy
+https://www.energy.gov/sites/prod/files/2013/09/f2/Harnessed%20Atom%20-%20Teachers%20Edition%202013.pdf
 
-## Refresh the report screenshots
+3. The Water Cycle – NASA
+https://science.nasa.gov/wp-content/uploads/2023/10/Water_Cycle_05_03_20.pdf
 
-When running locally, install the optional documentation utilities with `python -m pip install playwright reportlab`, then run `python -m playwright install chromium`. Keep the app running on port 8000 and execute `python docs/capture_screenshots.py`, then `python docs/build_report.py`. This replaces the clearly labeled interface design preview in the PDF with actual rendered desktop and chat screenshots. Capture the mobile image as optional extra evidence.
+4. Newton's Second Law – NASA
+https://www.nasa.gov/wp-content/uploads/2023/03/stemonstrations-newtons-second-law.pdf
+
+5. Writing for Success – BCcampus Open Education
+https://opentextbc.ca/writingforsuccess/open/download?type=pdf
+
+6. About Communication – eCampusOntario Open Library
+https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2310/4/About-Communication-1724266213._print.pdf
+
+7. Organizing Instruction and Study to Improve Student Learning – U.S. Department of Education
+https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf
+
+8. Street Cred: Evaluating Sources – University of Oklahoma
+https://learn.k20center.ou.edu/lesson/508/pdf
+
+9. Grade 1 Leveled Reader in Tagalog: Si Navy at si Bora – USAID–DepEd ABC+ Partnership
+https://www.depedbinancity.ph/media/materials/Tagalog_Leveled_Reader_L1_V2.pdf
 
 ## Actual PDF ingestion and licensing
 
