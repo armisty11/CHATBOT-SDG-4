@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c72">
+  <meta name="description" content="A Filipino learning companion for accessible, confident study.">
+  <title>Gabay Aral | Your AI learning companion</title>
+  <link rel="stylesheet" href="/web/style.css">
+  <script src="/web/chat.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="Gabay Aral home">
+        <span class="brand-icon" aria-hidden="true">g<span>.</span></span>
+        <span><strong>Gabay Aral</strong><small>LEARNING COMPANION</small></span>
+      </a>
+      <button class="new-chat" type="button" id="reset" disabled><span aria-hidden="true">＋</span> New conversation</button>
+      <nav aria-label="Learning features">
+        <h2>Learning workspace</h2>
+        <button class="nav-item" data-prompt="Explain photosynthesis in simple terms."><span class="nav-icon">▤</span> Explore a lesson</button>
+        <button class="nav-item" data-prompt="Create a 3-day study plan for algebra, 30 minutes per day."><span class="nav-icon">▦</span> Study planner</button>
+        <button class="nav-item" data-prompt="Quiz me on fractions."><span class="nav-icon">◇</span> Practice quiz</button>
+        <button class="nav-item" data-prompt="Calculate my score: 18 out of 24."><span class="nav-icon">▥</span> Score calculator</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="goal">
+          <span class="goal-number">4</span>
+          <div><b>QUALITY EDUCATION</b><small>UN Sustainable Development Goal</small></div>
+        </div>
+        <p>Education for every learner.</p>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <span class="header-kicker">YOUR LEARNING SPACE</span>
+          <h1>Study companion</h1>
+        </div>
+        <span class="mode" id="mode"><span class="mode-dot"></span> Connecting</span>
+      </header>
+      <div class="conversation">
+        <section id="welcome" class="welcome" aria-labelledby="welcome-heading">
+          <div class="welcome-icon" aria-hidden="true">g<span>.</span></div>
+          <p class="eyebrow">KUMUSTA, LEARNER!</p>
+          <h2 id="welcome-heading">What will you learn today?</h2>
+          <p class="intro">Understand a lesson, prepare for your next exam, or create a study plan that fits your life.</p>
+          <div class="quick-grid">
+            <button class="quick" data-prompt="Explain photosynthesis in simple terms.">
+              <span class="quick-icon q1" aria-hidden="true">▤</span><span><b>Understand a lesson</b><small>Explain photosynthesis simply.</small></span><span class="arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="quick" data-prompt="Create a 3-day study plan for algebra, 30 minutes per day.">
+              <span class="quick-icon q2" aria-hidden="true">▦</span><span><b>Plan your study</b><small>Build a realistic 3-day schedule.</small></span><span class="arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="quick" data-prompt="Quiz me on fractions.">
+              <span class="quick-icon q3" aria-hidden="true">◇</span><span><b>Practice what you know</b><small>Try a short fractions quiz.</small></span><span class="arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="quick" data-prompt="Calculate my score: 18 out of 24.">
+              <span class="quick-icon q4" aria-hidden="true">▥</span><span><b>Check your progress</b><small>Calculate a practice score.</small></span><span class="arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <p class="language-note">English · Filipino · Taglish <span>— Gemini mode supports flexible conversation</span></p>
+        </section>
+        <section id="messages" class="messages" aria-label="Conversation" aria-live="polite"></section>
+        <div id="loading" class="loading" hidden><span></span><span></span><span></span><span class="loading-text">Working on your reply…</span></div>
+      </div>
+      <footer class="composer-wrap">
+        <form id="chat" class="composer">
+          <label for="message" class="sr-only">Your message</label>
+          <textarea id="message" rows="2" maxlength="1500" placeholder="Ask a question or tell me what you're studying…" required></textarea>
+          <div class="composer-bottom">
+            <span id="status" role="status">Connecting to your learning workspace…</span>
+            <div class="send-controls"><span class="count" id="count">0 / 1500</span><button id="send" disabled type="submit" aria-label="Send message">Send <span aria-hidden="true">↑</span></button></div>
+          </div>
+        </form>
+        <p class="disclaimer">AI can make mistakes. Check important information with your teacher or trusted learning materials.</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

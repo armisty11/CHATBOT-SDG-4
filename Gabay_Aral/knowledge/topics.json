@@ -1,0 +1,476 @@
+[
+  {
+    "id": "M01",
+    "title": "Fractions and equivalent fractions",
+    "keywords": [
+      "fraction",
+      "fractions",
+      "numerator",
+      "denominator",
+      "equivalent",
+      "math",
+      "mathematics"
+    ],
+    "source_id": "OPENSTAX",
+    "selections": [
+      {
+        "page": 283,
+        "clip": [
+          68,
+          564,
+          543,
+          600
+        ]
+      },
+      {
+        "page": 296,
+        "clip": [
+          69,
+          318,
+          543,
+          347
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "title": "Linear equations",
+    "keywords": [
+      "algebra",
+      "linear",
+      "equation",
+      "equations",
+      "solve",
+      "variable",
+      "math",
+      "mathematics"
+    ],
+    "source_id": "OPENSTAX",
+    "selections": [
+      {
+        "page": 148,
+        "clip": [
+          69,
+          153,
+          543,
+          204
+        ]
+      },
+      {
+        "page": 149,
+        "clip": [
+          68,
+          200,
+          543,
+          234
+        ]
+      },
+      {
+        "page": 263,
+        "clip": [
+          68,
+          601,
+          543,
+          659
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "title": "Percentages and ratios",
+    "keywords": [
+      "percent",
+      "percentage",
+      "percentages",
+      "ratio",
+      "ratios",
+      "proportion",
+      "discount",
+      "math",
+      "mathematics"
+    ],
+    "source_id": "OPENSTAX",
+    "selections": [
+      {
+        "page": 526,
+        "clip": [
+          68,
+          116,
+          544,
+          225
+        ]
+      },
+      {
+        "page": 533,
+        "clip": [
+          68,
+          239,
+          544,
+          286
+        ]
+      },
+      {
+        "page": 543,
+        "clip": [
+          68,
+          292,
+          544,
+          316
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S01",
+    "title": "Photosynthesis",
+    "keywords": [
+      "photosynthesis",
+      "plant",
+      "plants",
+      "chlorophyll",
+      "sunlight",
+      "biology",
+      "science",
+      "glucose"
+    ],
+    "source_id": "DOE",
+    "selections": [
+      {
+        "page": 23,
+        "clip": [
+          28,
+          92,
+          103,
+          208
+        ]
+      },
+      {
+        "page": 23,
+        "clip": [
+          110,
+          315,
+          328,
+          365
+        ]
+      },
+      {
+        "page": 23,
+        "clip": [
+          28,
+          278,
+          103,
+          323
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "title": "The water cycle",
+    "keywords": [
+      "water",
+      "cycle",
+      "evaporation",
+      "condensation",
+      "precipitation",
+      "collection",
+      "science"
+    ],
+    "source_id": "NASA_WATER",
+    "selections": [
+      {
+        "page": 2,
+        "clip": null
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "title": "Force and motion",
+    "keywords": [
+      "force",
+      "motion",
+      "newton",
+      "newtons",
+      "physics",
+      "acceleration",
+      "science"
+    ],
+    "source_id": "NASA_MOTION",
+    "selections": [
+      {
+        "page": 2,
+        "clip": [
+          34,
+          309,
+          304,
+          446
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E01",
+    "title": "Reading comprehension and main ideas",
+    "keywords": [
+      "reading",
+      "comprehension",
+      "main",
+      "idea",
+      "summary",
+      "summarize",
+      "english",
+      "literacy"
+    ],
+    "source_id": "BCREAD",
+    "selections": [
+      {
+        "page": 60,
+        "clip": [
+          55,
+          360,
+          561,
+          438
+        ]
+      },
+      {
+        "page": 60,
+        "clip": [
+          55,
+          450,
+          561,
+          524
+        ]
+      },
+      {
+        "page": 60,
+        "clip": [
+          55,
+          647,
+          561,
+          732
+        ]
+      },
+      {
+        "page": 61,
+        "clip": [
+          53,
+          54,
+          562,
+          104
+        ]
+      }
+    ]
+  },
+  {
+    "id": "E02",
+    "title": "Subject-verb agreement",
+    "keywords": [
+      "grammar",
+      "subject",
+      "verb",
+      "agreement",
+      "english",
+      "sentence",
+      "plural"
+    ],
+    "source_id": "COMMS",
+    "selections": [
+      {
+        "page": 11,
+        "clip": [
+          54,
+          191,
+          558,
+          249
+        ]
+      },
+      {
+        "page": 12,
+        "clip": [
+          57,
+          55,
+          470,
+          144
+        ]
+      },
+      {
+        "page": 18,
+        "clip": [
+          84,
+          334,
+          539,
+          429
+        ]
+      }
+    ]
+  },
+  {
+    "id": "L01",
+    "title": "Active recall",
+    "keywords": [
+      "active",
+      "recall",
+      "remember",
+      "memory",
+      "study",
+      "review",
+      "reviewing",
+      "learning",
+      "memorize",
+      "memorization"
+    ],
+    "source_id": "IES",
+    "selections": [
+      {
+        "page": 32,
+        "clip": [
+          200,
+          128,
+          511,
+          254
+        ]
+      }
+    ]
+  },
+  {
+    "id": "L02",
+    "title": "Spaced repetition and study planning",
+    "keywords": [
+      "spaced",
+      "repetition",
+      "spacing",
+      "study",
+      "plan",
+      "review",
+      "cramming",
+      "schedule",
+      "learning"
+    ],
+    "source_id": "IES",
+    "selections": [
+      {
+        "page": 13,
+        "clip": [
+          78,
+          141,
+          537,
+          171
+        ]
+      },
+      {
+        "page": 15,
+        "clip": [
+          86,
+          143,
+          302,
+          285
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D01",
+    "title": "Evaluating online information",
+    "keywords": [
+      "digital",
+      "literacy",
+      "online",
+      "information",
+      "credible",
+      "source",
+      "sources",
+      "misinformation",
+      "research",
+      "fake"
+    ],
+    "source_id": "K20",
+    "selections": [
+      {
+        "page": 1,
+        "clip": [
+          51,
+          290,
+          551,
+          421
+        ]
+      },
+      {
+        "page": 5,
+        "clip": [
+          51,
+          223,
+          539,
+          280
+        ]
+      },
+      {
+        "page": 5,
+        "clip": [
+          60,
+          379,
+          535,
+          425
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F01",
+    "title": "Filipino reading: Si Navy at si Bora",
+    "keywords": [
+      "filipino",
+      "tagalog",
+      "pangunahing",
+      "ideya",
+      "pagbasa",
+      "buod",
+      "talata",
+      "wika",
+      "navy",
+      "bora",
+      "kakayahan"
+    ],
+    "source_id": "TAGALOG",
+    "selections": [
+      {
+        "page": 19,
+        "clip": [
+          52,
+          300,
+          382,
+          445
+        ]
+      },
+      {
+        "page": 20,
+        "clip": [
+          52,
+          295,
+          343,
+          440
+        ]
+      },
+      {
+        "page": 21,
+        "clip": [
+          52,
+          310,
+          360,
+          498
+        ]
+      },
+      {
+        "page": 22,
+        "clip": [
+          52,
+          300,
+          385,
+          529
+        ]
+      }
+    ]
+  }
+]
